@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registro</title>
+</head>
+
+<body>
+
+    <header>
+        <h1 style="text-align: center;">Registrarse</h1>
+    </header>
+
+    <nav>
+        <a href="../../index.html">Inicio de sesión</a>
+    </nav>
+
+    <main>
+        <section>
+            <form>
+                <label>Nombres:</label><br>
+                <input type="text" name="nombres" required placeholder="Ingrese sus nombres">
+                <br><br>
+
+                <label>Apellidos:</label><br>
+                <input type="text" name="apellidos" required placeholder="Ingrese sus apellidos">
+                <br><br>
+
+                <label>Cédula:</label><br>
+                <input type="text" name="cedula" required maxlength="10" placeholder="Ingrese su cédula">
+                <br><br>
+
+                <label>Fecha de nacimiento:</label><br>
+                <input type="date" name="fechaNacimiento" required>
+                <br><br>
+
+                <label>Género:</label><br>
+                <select name="genero" required>
+                    <option value="">Seleccione una opción</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="femenino">Femenino</option>
+                </select>
+                <br><br>
+
+                <label>Correo electrónico:</label><br>
+                <input type="email" name="correo" required placeholder="ejemplo@correo.com">
+                <br><br>
+
+                <label>Contraseña:</label><br>
+                <input type="password" name="contrasena" required minlength="8" maxlength="16" placeholder="8 a 16 caracteres">
+                <br><br>
+
+                <a href="../principal/principal.html">
+                    <button type="button">Registrarse</button>
+                </a>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Examen Vasquez Lady - Fundamentos de Sistemas Web</p>
+    </footer>
+
+</body>
+
+</html>

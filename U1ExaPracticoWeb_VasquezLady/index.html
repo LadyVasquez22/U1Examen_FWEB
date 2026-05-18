@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de Sesión</title>
+</head>
+
+<body>
+
+    <header>
+        <h1 style="text-align: center; color: darkblue;">
+            SISTEMA DE TUTORÍAS
+        </h1>
+        <p style="text-align: center;">
+            Plataforma para solicitar tutorías académicas.
+        </p>
+    </header>
+
+    <nav style="text-align: center;">
+        <a href="./pages/registro/registro.html">
+            Registrarse
+        </a>
+    </nav>
+
+    <main>
+        <section>
+            <form>
+                <h2>Inicio de sesión</h2>
+                <label>Usuario o correo electrónico:</label><br>
+                <input
+                    type="text" name="usuario" required maxlength="100" placeholder="Ingrese su usuario">
+                <br><br>
+                <label>Contraseña:</label><br>
+                <input type="password" name="contrasena" required minlength="8" maxlength="16" placeholder="Ingrese su contraseña">
+                <br><br>
+                <a href="./pages/principal/principal.html">
+                    <button type="button"> Iniciar sesión </button>
+                </a>
+            </form>
+        </section>
+    </main>
+
+    <aside>
+        <p>
+            Si no tienes una cuenta, debes registrarte para acceder al sistema.
+        </p>
+    </aside>
+
+    <footer style="text-align: center;">
+        <p>Examen Vasquez Lady - Fundamentos de Sistemas Web  </p>
+    </footer>
+
+</body>
+
+</html>
